@@ -1,0 +1,22 @@
+.div1 {
+    background-color: #E6F7FF;
+    text-align: center;
+}
+
+.div1 h3 {
+    color:#1e90ff;
+}
+
+h2 {
+    color:#1e90ff;
+}
+
+body {
+    text-align: center;
+}
+
+.div1:hover {
+
+    background-color: #B2EBFF;
+}
+

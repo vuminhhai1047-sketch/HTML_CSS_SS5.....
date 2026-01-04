@@ -1,0 +1,28 @@
+.class:hover {
+    color: red;
+}
+
+.class1 {
+
+}
+
+.div1 {
+    background-color: #F4F4F9;
+    height: 450px;
+    text-align: center;
+}
+
+.div1 img {
+    height: 300px;
+}
+
+.div1 h1 {
+    color:#1F5FFF;
+    padding-top: 20px;
+}
+
+
+.div2 {
+    text-align: center;
+    
+}

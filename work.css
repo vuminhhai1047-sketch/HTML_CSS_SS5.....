@@ -1,0 +1,49 @@
+header {
+    background-color: #0384C6;
+    text-align: center;
+    color:white;
+}
+
+h2 {
+    color: #146195;
+}
+
+footer {
+    background-color: #0384C6;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    height: 40px;
+    font-weight: bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+
+#warning {
+    color:red;
+}
+
+ul>li::before {
+    content: '🦷';
+}
+
+ul>li:hover {
+    color:chocolate;
+}
+
+body {
+    background-color:#F0F9FF;
+}
+
+span {
+    color: #5EA6CB;
+}
+
+a {
+    font-weight: bold;
+}
+
+

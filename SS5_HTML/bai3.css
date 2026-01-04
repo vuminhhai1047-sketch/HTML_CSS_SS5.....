@@ -1,0 +1,22 @@
+header {
+    text-align: center;
+}
+
+h1 {
+    color: #1e90ff;
+    padding-top: 2px;
+}
+
+div {
+    background-color: #f4f4f9;
+    height: 150px;
+}
+
+.body1 {
+    margin-left: 4px;
+}
+
+
+.content {
+    padding-left: 20px;
+}
